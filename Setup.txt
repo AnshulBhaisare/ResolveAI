@@ -1,0 +1,32 @@
+2. Sample Setup Details
+Use these for your initial testing:
+
+Company Admin Account
+
+Company Name: ResolveAI Demo Corp
+Email: admin@demo.com
+Password: Admin@123 (Note: Password must be at least 6 characters)
+Team Member Account
+
+Name: John (Support Lead)
+Email: john@demo.com
+Password: Staff@123
+Invite Code: (Get this from the Admin's "Teams" page after signup)
+
+Customer Support - AE1B54FB
+Technical Support - 2961BE9E
+Billing & Payments - BE7F90B8
+Operations - 35DF53BE
+Quality Assurance - 568F35AA
+
+cd "d:\Resume Projects\ResolveAI\backend"
+# If using venv: .\venv\Scripts\activate
+python -m uvicorn main:app --reload
+
+
+cd "d:\Resume Projects\ResolveAI\frontend"
+npm run dev
+
+
+Advancements: 
+add forgot password

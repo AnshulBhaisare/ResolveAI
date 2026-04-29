@@ -1,0 +1,49 @@
+# =========================
+# 🔹 Python (Backend)
+# =========================
+venv/
+backend/venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Environment variables
+.env
+backend/.env
+
+# Logs
+*.log
+
+# =========================
+# 🔹 Node.js (Frontend)
+# =========================
+node_modules/
+frontend/node_modules/
+
+# Build / production
+dist/
+frontend/dist/
+build/
+
+# =========================
+# 🔹 IDE / Editor files
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# 🔹 OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# 🔹 Misc
+# =========================
+.streamlit/
+*.bak
+*.tmp
